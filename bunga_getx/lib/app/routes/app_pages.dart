@@ -1,9 +1,14 @@
+import 'package:bunga_getx/app/modules/pemesanan/views/pemesanan_view.dart';
 import 'package:get/get.dart';
 
 import '../modules/counter/bindings/counter_binding.dart';
 import '../modules/counter/views/counter_view.dart';
+import '../modules/formulir/bindings/formulir_binding.dart';
+import '../modules/formulir/views/formulir_view.dart';
 import '../modules/home/bindings/home_binding.dart';
 import '../modules/home/views/home_view.dart';
+import '../modules/pemesanan/bindings/pemesanan_binding.dart';
+import '../modules/pemesanan/views/pemesanan_output_view.dart';
 
 part 'app_routes.dart';
 
@@ -20,8 +25,18 @@ class AppPages {
     ),
     GetPage(
       name: _Paths.COUNTER,
-      page: () =>  CounterView(),
+      page: () => CounterView(),
       binding: CounterBinding(),
+    ),
+    GetPage(
+      name: _Paths.FORMULIR,
+      page: () => const FormulirView(),
+      binding: FormulirBinding(),
+    ),
+    GetPage(
+      name: _Paths.PEMESANAN,
+      page: () => PemesananView(),
+      binding: PemesananBinding(),
     ),
   ];
 }
