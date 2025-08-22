@@ -15,7 +15,7 @@ class HomeView extends GetView<HomeController> {
       body: Center(
         child: Column(
           mainAxisAlignment: MainAxisAlignment.center,
-          children: [ 
+          children: [
             ElevatedButton(
               onPressed: () => Get.toNamed("/counter"),
               child: const Text('Counter Page'),
@@ -29,6 +29,16 @@ class HomeView extends GetView<HomeController> {
             ElevatedButton(
               onPressed: () => Get.toNamed("/pemesanan"),
               child: const Text('Pemesanan Page'),
+            ),
+            const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () => Get.toNamed("/post"),
+              child: const Text('Post Page'),
+            ),
+             const SizedBox(height: 20),
+            ElevatedButton(
+              onPressed: () => Get.toNamed("/album"),
+              child: const Text('Album Page'),
             ),
           ],
         ),
